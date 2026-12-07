@@ -1,3 +1,12 @@
 
 - [Abhishek-Project](https://github.com/SeshadriRC/devops-cloud-interview-guide/blob/main/my-guide/Projects.md) - sec 8 is for terraform EKS provision
 - [S3-kubernetes-Integration](https://github.com/SeshadriRC/S3-app)
+
+
+## EKS Provision
+
+- Install awscli, EKSCTL, Kubectl
+
+- [EKS-cluster-multi-AZ-abhi-easy](https://github.com/SeshadriRC/observability-zero-to-hero/tree/main/day-2#-step-1-create-eks-cluster)
+    - [EKS-cluster-volume-setup](https://github.com/SeshadriRC/observability-zero-to-hero/tree/main/day-5#-step-by-step-setup) - volume setup
+- [EKS-Provision-multi-AZ-CKA](https://github.com/SeshadriRC/CKA-Certification-Course-2025/blob/main/Day%2044/eks-config.yaml)
