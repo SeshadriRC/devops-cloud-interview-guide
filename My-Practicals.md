@@ -1,6 +1,9 @@
 
 - [Commonly-used-ports](https://github.com/SeshadriRC/devops-cloud-interview-guide/blob/main/topics/ports.md)
 - [Abhishek-Project](https://github.com/SeshadriRC/devops-cloud-interview-guide/blob/main/my-guide/Projects.md) - sec 8 is for terraform EKS provision
+- Hashicorp vault setup using container, refer devopshack Day 22
+- Opentelemetry explanation and setup in gitlab, refer devopshack Day 23
+- [Postgress-kubernetes-Integration](https://github.com/SeshadriRC/Postgress-app)
 - [S3-kubernetes-Integration](https://github.com/SeshadriRC/S3-app)
 
 
