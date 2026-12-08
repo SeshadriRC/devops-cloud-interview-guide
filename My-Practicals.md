@@ -14,7 +14,7 @@
 - [EKS-cluster-multi-AZ-abhi-easy](https://github.com/SeshadriRC/observability-zero-to-hero/tree/main/day-2#-step-1-create-eks-cluster)
     - [EKS-cluster-volume-setup](https://github.com/SeshadriRC/observability-zero-to-hero/tree/main/day-5#-step-by-step-setup) - volume setup
 - [EKS-Provision-multi-AZ-CKA](https://github.com/SeshadriRC/CKA-Certification-Course-2025/blob/main/Day%2044/eks-config.yaml)
-
+- [My-EKS](https://github.com/SeshadriRC/CKA-Certification-Course-2025/blob/main/Day%2044/my-eks-config.yaml)
 
 ## Git Lab
 
