@@ -22,6 +22,10 @@
 - [Repo](https://gitlab.com/users/aj.inbox97/groups)
 - Docs you can find in the local desktop
 
+## Hashicorp vault
+
+- [vault-repo](https://github.com/SeshadriRC/Vault-app)
+
 ## Kubernetes
 
 - [Postgress-kubernetes-Integration](https://github.com/SeshadriRC/Postgress-app)
