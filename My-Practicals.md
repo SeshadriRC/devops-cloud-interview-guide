@@ -23,6 +23,7 @@
 ## Jenkins 
 
 - [Jenkins-hashicorp-integration](https://github.com/SeshadriRC/Jenkins-Basics-To-Production/tree/main/hashicorp-vault-integration)
+- [Jenkins-Vault-Practice](https://github.com/SeshadriRC/Jenkins-Basics-To-Production/tree/main/hashicorp-vault-practice)
 
 ## Git Lab
 
