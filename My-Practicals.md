@@ -42,6 +42,11 @@
 - [S3-kubernetes-Integration](https://github.com/SeshadriRC/S3-app)
 
 ---
+## Linux
+
+- [Hostname-Change-ec2-ubuntu](https://github.com/SeshadriRC/ultimate-linux-guide/blob/main/My-Activities/hostname-change-aws.md)
+
+---
 ## Observability
 
 - [Observability-practice](https://github.com/SeshadriRC/Observability-app)
