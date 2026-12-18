@@ -23,6 +23,7 @@
 ## Jenkins 
 
 - [Jenkins-hashicorp-integration](https://github.com/SeshadriRC/Jenkins-Basics-To-Production/tree/main/hashicorp-vault-integration)
+- [Agent-Setup-EC2](https://github.com/SeshadriRC/Jenkins-Basics-To-Production/blob/main/Jenkins-Agent-setup/ec2-agent-setup.md)
 - [Jenkins-Vault-Practice](https://github.com/SeshadriRC/Jenkins-Basics-To-Production/tree/main/hashicorp-vault-practice)
 
 ## Git Lab
