@@ -7,6 +7,7 @@
 
 ## Ansible
 
+- [Repo](https://github.com/SeshadriRC/ansible-zero-to-hero)
 - [Important Concepts](https://github.com/SeshadriRC/ansible-zero-to-hero/blob/main/Important-concepts.md)
 - [500-VM-Monitor](https://github.com/SeshadriRC/devops-cloud-interview-guide/blob/main/01-Ansible/Projects/VM-monitor.md)
 - [Oracle-DB patching and User creation](https://github.com/SeshadriRC/documentation/tree/main/Ansible/My-Activities)
@@ -17,23 +18,30 @@
 
 ## CICD
 
+- [Repo-Github-Actions](https://github.com/SeshadriRC/GitHub-Actions-Zero-to-Hero)
+- [Repo-Jenkins](https://github.com/SeshadriRC/Jenkins-Basics-To-Production)
 - [Jenkins-important-concepts](https://github.com/SeshadriRC/Jenkins-Basics-To-Production/blob/main/Important-concepts.md)
 - [End-to-End-CICD](https://github.com/SeshadriRC/end-to-end)
 - [abhi-cicd-java-argo](https://github.com/SeshadriRC/Jenkins-Zero-To-Hero/tree/main/java-maven-sonar-argocd-helm-k8s)
 
 ## Docker
+
+- [Repo](https://github.com/SeshadriRC/Docker-Zero-to-Hero)
 - [Important concepts](https://github.com/SeshadriRC/Docker-Zero-to-Hero/blob/main/important-concepts.md)
 
 ## Kubernetes
 
+- [Repo](https://github.com/SeshadriRC/CKA-Certification-Course-2025)
 - [Important concepts](https://github.com/SeshadriRC/Kubernetes-Zero-to-Hero/blob/main/Important-concepts.md)
 
 ## Networking
 
+- [Networking](https://github.com/SeshadriRC/a-to-z-of-networking)
 - [Important-concepts](https://github.com/SeshadriRC/a-to-z-of-networking/blob/main/Concepts/Important-concepts.md)
 
 ## Observability
 
+- [observability-zero-to-hero](https://github.com/SeshadriRC/observability-zero-to-hero)
 - [Prometheus-Grafana-Installation-on-Kubernetes](https://github.com/SeshadriRC/DevOps-Docs/blob/main/Prometheus&Grafana/Prometheus&Grafan.md)
    
    ### Datadog
