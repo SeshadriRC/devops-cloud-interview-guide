@@ -17,6 +17,8 @@
 - [EKS-Provision-multi-AZ-CKA](https://github.com/SeshadriRC/CKA-Certification-Course-2025/blob/main/Day%2044/eks-config.yaml)
 - [My-EKS](https://github.com/SeshadriRC/CKA-Certification-Course-2025/blob/main/Day%2044/my-eks-config.yaml)
 
+- [IRSA](https://github.com/SeshadriRC/aws-devops-zero-to-hero/blob/main/Practicals/IRSA.md)  - **Need to Practice**
+
 ---
 # CICD
 
