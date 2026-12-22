@@ -39,6 +39,10 @@
 - [Networking](https://github.com/SeshadriRC/a-to-z-of-networking)
 - [Important-concepts](https://github.com/SeshadriRC/a-to-z-of-networking/blob/main/Concepts/Important-concepts.md)
 
+## Nginx
+
+- [Nginx](https://github.com/SeshadriRC/nginx-zero-to-hero)
+
 ## Observability
 
 - [observability-zero-to-hero](https://github.com/SeshadriRC/observability-zero-to-hero)
