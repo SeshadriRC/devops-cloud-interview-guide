@@ -8,6 +8,10 @@
 
 ---
 
+## AWS
+
+- [Trust-policy-EC2](https://github.com/SeshadriRC/aws-devops-zero-to-hero/blob/main/Important-concepts/Topics/Trust-policy.md)
+
 ## EKS Provision
 
 - Install awscli, EKSCTL, Kubectl
