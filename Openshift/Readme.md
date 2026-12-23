@@ -14,6 +14,7 @@
     - namespace access denied due to vault auth role
     - postgress correct role usage, invalid role, admin password provision
     - Secret engine configuration
+    - Vault path creation
 - Cluster Upgrades
 - Operator level troubleshooting ( Postgresql, S3 bucket )
 
