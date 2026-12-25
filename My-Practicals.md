@@ -12,6 +12,7 @@
 
 - [Trust-policy-EC2](https://github.com/SeshadriRC/aws-devops-zero-to-hero/blob/main/Important-concepts/Topics/Trust-policy.md)
 - [Route-53-godaddy](https://github.com/SeshadriRC/aws-devops-zero-to-hero/blob/main/Practicals/Route53-DNS.md)
+- [AWS-SSO-setup](https://github.com/SeshadriRC/aws-devops-zero-to-hero/blob/main/Important-concepts/Topics/AWS-identify-center.md)
 
 ## EKS Provision
 
