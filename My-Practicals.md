@@ -28,6 +28,10 @@
 ---
 # CICD
 
+## Github Actions
+
+- [github-actions-oidc-practice](https://github.com/SeshadriRC/github-aws-oidc-practice)
+
 ## Jenkins 
 
 - [Jenkins-hashicorp-integration](https://github.com/SeshadriRC/Jenkins-Basics-To-Production/tree/main/hashicorp-vault-integration)
